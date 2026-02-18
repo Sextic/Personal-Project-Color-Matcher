@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #1e1e1e;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    margin-bottom: 5px;
+    font-size: 1.8rem;
+}
+
+p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+.color-code {
+    font-size: 1.6rem;
+    font-weight: bold;
+    font-family: 'Courier New', monospace;
+    background-color: #2a2a2a;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    color: #f0c040;
+    letter-spacing: 1px;
+}
+
+.options {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.color-box {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 4px solid transparent;
+    transition: all 0.2s;
+}
+
+.color-box:hover:not(.disabled) {
+    transform: scale(1.08);
+    border-color: #fff;
+}
+
+.color-box.correct {
+    border-color: #2ecc71;
+    box-shadow: 0 0 20px rgba(46, 204, 113, 0.5);
+}
+
+.color-box.wrong {
+    border-color: #e74c3c;
+    opacity: 0.5;
+}
+
+.color-box.disabled {
+    cursor: default;
+}
+
+.message {
+    font-size: 1.3rem;
+    font-weight: bold;
+    min-height: 35px;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.stats strong {
+    color: #f0c040;
+}
+
+.next-btn, .play-again-btn {
+    padding: 10px 24px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    transition: background-color 0.2s;
+}
+
+.next-btn {
+    background-color: #6c5ce7;
+}
+
+.next-btn:hover {
+    background-color: #5a4bd1;
+}
+
+.play-again-btn {
+    background-color: #00b894;
+}
+
+.play-again-btn:hover {
+    background-color: #00a381;
+}
+
+.hidden {
+    display: none;
+}
